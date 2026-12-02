@@ -1,0 +1,24 @@
+[
+  {
+    "engine": "chromium",
+    "baselineWebAnchors": 0,
+    "afterWebAnchors": 5,
+    "navigation": "browser popup, sidebar callback, keyboard Enter",
+    "contextMenu": "passed",
+    "copy": "full message and URL match",
+    "references": "file and skill navigation retained",
+    "viewports": "1200x940 and 390x1060; light and dark; no horizontal overflow",
+    "pageErrors": []
+  },
+  {
+    "engine": "webkit",
+    "baselineWebAnchors": 0,
+    "afterWebAnchors": 5,
+    "navigation": "browser popup, sidebar callback, keyboard Enter",
+    "contextMenu": "passed",
+    "copy": "not checked (clipboard permission unsupported)",
+    "references": "file and skill navigation retained",
+    "viewports": "1200x940 and 390x1060; light and dark; no horizontal overflow",
+    "pageErrors": []
+  }
+]
