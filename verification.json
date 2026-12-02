@@ -1,0 +1,28 @@
+[
+  {
+    "engine": "chromium",
+    "targets": 5,
+    "paths": "workspace root, session worktree, recent session, remote POSIX, remote Windows; exact paths including spaces",
+    "clipboard": "all 5 clipboard values match",
+    "missingDirectory": "hidden",
+    "ellipsis": "same command available",
+    "copyDoesNotNavigate": true,
+    "failureFeedback": "verified with denied clipboard-write permission",
+    "locales": "Chinese and English",
+    "viewports": "desktop 1200x850; mobile 390x940; no horizontal overflow",
+    "pageErrors": []
+  },
+  {
+    "engine": "webkit",
+    "targets": 5,
+    "paths": "workspace root, session worktree, recent session, remote POSIX, remote Windows; exact paths including spaces",
+    "clipboard": "native clipboard not read; verified selection callback paths",
+    "missingDirectory": "hidden",
+    "ellipsis": "same command available",
+    "copyDoesNotNavigate": true,
+    "failureFeedback": "not forced",
+    "locales": "Chinese and English",
+    "viewports": "desktop 1200x850; mobile 390x940; no horizontal overflow",
+    "pageErrors": []
+  }
+]
